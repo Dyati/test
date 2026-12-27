@@ -327,3 +327,12 @@ section[data-collapsed="true"] .articles {
   outline: 3px solid rgba(13, 110, 253, 1);
   outline-offset: 2px;
 }
+
+.img-3d{
+  border-radius: 16px;
+}
+
+.photo{
+  padding: 8px;
+  border-radius: 16px;
+}

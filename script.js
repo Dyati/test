@@ -57,10 +57,10 @@ class SiteFooter extends HTMLElement
     <hr class="container-lg">
     <nav aria-label="Footer site links">
         <ul class="list-inline mb-2" role="menubar">
-            <li class="list-inline-item link-underline mx-3" role="link"><a class="text-black" href="./" role="menuitem">Home</a></li>
-            <li class="list-inline-item link-underline mx-3" role="link"><a class="text-black" href="art.html" role="menuitem">Art</a></li>
-            <li class="list-inline-item link-underline mx-3" role="link"><a class="text-black" href="literature.html" role="menuitem">Literature</a></li>
-            <li class="list-inline-item link-underline mx-3" role="link"><a class="text-black" href="photography.html" role="menuitem">Photography</a></li>
+            <li class="list-inline-item link-underline" role="link"><a class="text-black" href="./" role="menuitem">Home</a></li>
+            <li class="list-inline-item link-underline" role="link"><a class="text-black" href="art.html" role="menuitem">Art</a></li>
+            <li class="list-inline-item link-underline" role="link"><a class="text-black" href="literature.html" role="menuitem">Literature</a></li>
+            <li class="list-inline-item link-underline" role="link"><a class="text-black" href="photography.html" role="menuitem">Photography</a></li>
         </ul>
         
     </nav>
