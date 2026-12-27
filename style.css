@@ -248,12 +248,11 @@ it is heralded with the comment "//WAIT TO SHOW INDEX PAGE CONTENTS" */
   padding: 14px 8px; /*0.2em 0.2em; */ /* increase touch area */
   /*font-weight: 700;
   /*background-color: #1d1d1f; */
-  background-color: black; /* #0d6efd;*/
-  color: rgb(
-    245,
-    245,
-    247
-  ); /* color of background as set at the top of this file*/
+  background-color: rgb(
+    142,
+    142,
+    145); /* #0d6efd;*/
+  color: black; /* color of background as set at the top of this file*/
   border: none; /* reset border */
   border-radius: 16px;
   cursor: pointer;

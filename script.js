@@ -34,9 +34,6 @@ class SiteHeader extends HTMLElement
                     <li class="ms-3 mb-3 mx-4" role="none">
                     <a class="text-black link-underline" href="photography.html" role="menuitem"> Photography </a>
                     </li>
-                    <li class="ms-3 mb-3 mx-4" role="none">
-                    <a class="text-black link-underline" href="blog.html" role="menuitem"> Blog </a>
-                    </li>
                 </ul>
             </div>
         </nav>
@@ -64,7 +61,6 @@ class SiteFooter extends HTMLElement
             <li class="list-inline-item link-underline mx-3" role="link"><a class="text-black" href="art.html" role="menuitem">Art</a></li>
             <li class="list-inline-item link-underline mx-3" role="link"><a class="text-black" href="literature.html" role="menuitem">Literature</a></li>
             <li class="list-inline-item link-underline mx-3" role="link"><a class="text-black" href="photography.html" role="menuitem">Photography</a></li>
-            <li class="list-inline-item link-underline mx-3" role="link"><a class="text-black" href="blog.html" role="menuitem">Blog</a></li>
         </ul>
         
     </nav>
