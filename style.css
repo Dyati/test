@@ -329,11 +329,15 @@ section[data-collapsed="true"] .articles {
 }
 
 .img-3d{
+  display: block;
   padding: 8px;
   border-radius: 16px;
+  box-sizing: border-box;
 }
 
 .photo{
+  display: block;
   padding: 8px;
   border-radius: 16px;
+  box-sizing: border-box;
 }
