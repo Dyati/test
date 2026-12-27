@@ -329,6 +329,7 @@ section[data-collapsed="true"] .articles {
 }
 
 .img-3d{
+  padding: 8px;
   border-radius: 16px;
 }
 
