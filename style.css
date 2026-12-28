@@ -1,3 +1,5 @@
+@import url('https://cdn.jsdelivr.net/npm/@fontsource-variable/adwaita-sans@6.0.0/index.css');
+
 /*background color of all pages*/
 :root {
   --bs-body-bg: rgb(245, 245, 247);
@@ -10,7 +12,6 @@ body {
   min-height: 100vh; /* full viewport height */
   margin: 0; /* remove default body margin */
   /*font-family: "Cantarell";*/
-  font-family: "Adwaita Sans", sans-serif;
 }
 
 /* Make main content take all available space */
@@ -337,12 +338,12 @@ section[data-collapsed="true"] .articles {
   box-sizing: border-box;
 }
 
-.photo{
+/*.photo{
   display: block;
   padding: 8px;
   border-radius: 16px;
   box-sizing: border-box;
-}
+}*/
 
 @font-face {
     font-family: "Adwaita Sans";
@@ -350,4 +351,13 @@ section[data-collapsed="true"] .articles {
     font-weight: 400;
     font-style: normal;
     font-display: swap;
+}
+
+* {
+    font-family: "Adwaita Sans", sans-serif;
+}
+
+
+*{
+  /*font-family: "Adwaita Sans Variable" sans-serif;*/
 }
