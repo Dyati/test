@@ -1,4 +1,4 @@
-@import url('https://cdn.jsdelivr.net/npm/@fontsource-variable/adwaita-sans@6.0.0/index.css');
+
 
 /*background color of all pages*/
 :root {
@@ -71,11 +71,12 @@ p {
   background-color: currentColor;
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform 0.25s;
+  transition: transform 0.20s;
   pointer-events: none;
 }
 
 .link-underline:hover::before {
+  opacity: 100% !important;
   transform: scaleX(1);
 }
 
@@ -357,7 +358,12 @@ section[data-collapsed="true"] .articles {
     font-family: "Adwaita Sans", sans-serif;
 }
 
+/*@import url('https://cdn.jsdelivr.net/npm/@fontsource-variable/adwaita-sans@6.0.0/index.css');*/
+/**{
+  font-family: "Adwaita Sans Variable" sans-serif;
+}*/
 
-*{
-  /*font-family: "Adwaita Sans Variable" sans-serif;*/
-}
+
+
+
+

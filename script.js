@@ -23,9 +23,6 @@ class SiteHeader extends HTMLElement
             <div class="collapse navbar-collapse" id="mobile-navigation">
                 <ul class="navbar-nav ms-auto" role="menubar">
                     <li class="ms-3 mb-3 mx-4" role="none">
-                        <a class="text-black link-underline" href="./" role="menuitem"> Home </a>
-                    </li>
-                    <li class="ms-3 mb-3 mx-4" role="none">
                     <a class="text-black link-underline" href="art.html" role="menuitem"> Art </a>
                     </li>
                     <li class="ms-3 mb-3 mx-4" role="none">
@@ -57,7 +54,6 @@ class SiteFooter extends HTMLElement
     <hr class="container-lg">
     <nav aria-label="Footer site links">
         <ul class="list-inline mb-2" role="menubar">
-            <li class="list-inline-item link-underline" role="link"><a class="text-black" href="./" role="menuitem">Home</a></li>
             <li class="list-inline-item link-underline" role="link"><a class="text-black" href="art.html" role="menuitem">Art</a></li>
             <li class="list-inline-item link-underline" role="link"><a class="text-black" href="literature.html" role="menuitem">Literature</a></li>
             <li class="list-inline-item link-underline" role="link"><a class="text-black" href="photos.html" role="menuitem">Photos</a></li>
