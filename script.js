@@ -32,7 +32,7 @@ class SiteHeader extends HTMLElement
                         <a class="text-black link-underline" href="literature.html" role="menuitem"> Literature </a>
                     </li>
                     <li class="ms-3 mb-3 mx-4" role="none">
-                    <a class="text-black link-underline" href="photography.html" role="menuitem"> Photography </a>
+                    <a class="text-black link-underline" href="photos.html" role="menuitem"> Photos </a>
                     </li>
                 </ul>
             </div>
@@ -60,7 +60,7 @@ class SiteFooter extends HTMLElement
             <li class="list-inline-item link-underline" role="link"><a class="text-black" href="./" role="menuitem">Home</a></li>
             <li class="list-inline-item link-underline" role="link"><a class="text-black" href="art.html" role="menuitem">Art</a></li>
             <li class="list-inline-item link-underline" role="link"><a class="text-black" href="literature.html" role="menuitem">Literature</a></li>
-            <li class="list-inline-item link-underline" role="link"><a class="text-black" href="photography.html" role="menuitem">Photography</a></li>
+            <li class="list-inline-item link-underline" role="link"><a class="text-black" href="photos.html" role="menuitem">Photos</a></li>
         </ul>
         
     </nav>
